@@ -18,6 +18,9 @@
 
 ### 📌 Featured Projects
 
+- **[ Coffee Shop Sales & PerformanceAnalysis](https://github.com/Dixitshristi/coffee-shop-sales-analysis)**
+  Integrates an interactive Power BI Executive Dashboard with Python (Pandas, Seaborn) exploratory data analysis to uncover sales trends, peak rush periods, and revenue drivers.
+
 - **[Superstore Sales Analytics & Forecasting Dashboard](https://github.com/Dixitshristi/Superstore-Sales-Analytics-Forecasting-Dashboard)**  
   Built a star-schema Power BI dashboard utilizing DAX and Power Query across 4 years of retail sales to uncover revenue leaks and forecast trends.
 
