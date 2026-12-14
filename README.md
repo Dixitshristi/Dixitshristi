@@ -18,6 +18,9 @@
 
 ### 📌 Featured Projects
 
+- **[Yamuna-River-Drain-Pollution-Analysis-Dashboard](https://github.com/Dixitshristi/Yamuna-River-Drain-Pollution-Analysis-Dashboard)**  
+  End-to-end water quality analytics of the Yamuna River in Delhi (2018–2024) using Python (Pandas) and Power BI based on CPCB NWMP records
+
 - **[ Coffee Shop Sales & PerformanceAnalysis](https://github.com/Dixitshristi/coffee-shop-sales-analysis)**
   Integrates an interactive Power BI Executive Dashboard with Python (Pandas, Seaborn) exploratory data analysis to uncover sales trends, peak rush periods, and revenue drivers.
 
