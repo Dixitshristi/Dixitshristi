@@ -1,4 +1,4 @@
-# Hi 👋, I'm Shristi Dixit
+# Hi, I'm Shristi Dixit
 
 **AI-Augmented Data Analyst** combining core technical data analysis with business intelligence and modern AI tools to extract actionable insights and optimize reporting workflows.
 
